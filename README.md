@@ -24,7 +24,9 @@ The distribution includes the main application and a separate configuration tool
 
 ## Screenshots
 
-<!-- Add application screenshots here. -->
+![ASCIIOverlay window](screenshots/windows.png)
+![ASCIIOverlay nature](screenshots/nature.png)
+
 
 ## System requirements
 
