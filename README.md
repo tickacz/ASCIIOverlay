@@ -6,6 +6,10 @@ ASCIIOverlay is a portable Windows application that transforms your monitor into
 
 The distribution includes the main application and a separate configuration tool. It does not include the ASCIIOverlay project's source code.
 
+## Download
+
+**[Download ASCIIOverlay v1.0](../../releases/latest)**
+
 ## Features
 
 - Real-time screen capture using Windows Graphics Capture and Direct3D 11.
