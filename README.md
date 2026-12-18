@@ -8,7 +8,7 @@ The distribution includes the main application and a separate configuration tool
 
 ## Download
 
-**[Download ASCIIOverlay v1.0](../../releases/latest)**
+**[Download ASCIIOverlay (latest release)](../../releases/latest)**
 
 ## Features
 
